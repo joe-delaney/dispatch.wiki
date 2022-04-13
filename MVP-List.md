@@ -27,7 +27,7 @@ Slack Chat, a clone of Slack, is a full-stack web application. that allows users
 * Logged in users will be able to create new channels and delete channels that they are the creators of
 * Logged in users will be able to edit and/or delete messages that they have created
 * All channels that the logged in user is subscribed to will appear in a list on the logged in user's main page
-* Logged in users will be able to leave channels they have subscribed to.
+* Logged in users will be able to leave channels they have subscribed to
 ### 7. Production README (04/29/2022, 0.5 days)
 
 ### Bonus Features
