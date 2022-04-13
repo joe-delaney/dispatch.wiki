@@ -7,7 +7,20 @@ Slack Chat, a clone of Slack, is a full-stack web application. that allows users
 * Users will not be able to create, read, update, or destroy messages without logging in
 * Upon login, users will be taken to their main messages screen (will not be functional at this stage, but should be formatted) 
 ### 3. Live chat and messages (04/24/2022, 1 day) -- CRUD
+* Logged in users can create and send messages to the feed, which automatically appear in the messages feed
+* Messages will be displayed in chronological order with timestamps
+* Logged in users will be able to edit and/or delete messages that they have created
 ### 4. Direct Messages
+* Logged in users will be able to send messages in real time directly to another user
+* This message can only be seen by the sender and the intended recipient
+* All direct message threads will be shown in a list on the logged in user's main page
 ### 5. Group Messages
-### 6. Channels
+* Logged in users will be able to send messages in real time directly to a group of users
+* Messages can only be sent and viewed by users included in this multi-person direct message
+* All group message threads will be shown in a list on the logged in user's main page.
+### 6. Channels -- CRUD
+* Logged in users will be able to subscribe to channels, which are created to serve an intended purpose (i.e. A specific team or interest)
+* Only users who choose to subscribe to a channel are able to send messages and view messages of other subscribed users
+* Logged in users will be able to create new channels and delete channels that they are the creators of
+* All channels that the logged in user is subscribed to will appear in a list on the logged in user's main page
 ### 7. Production README
