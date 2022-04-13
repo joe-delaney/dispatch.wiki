@@ -2,7 +2,7 @@ Welcome to the Slack Chat wiki!
 
 # Slack Chat Design Documents
 * [MVP List](https://github.com/joe-delaney/slack-chat/wiki/MVP-List)
-* Database Schema
+* [Database Schema] (https://github.com/joe-delaney/slack-chat/wiki/Database-Schema)
 * Sample State
 * Frontend Routes and Components
 * Backend Routes
