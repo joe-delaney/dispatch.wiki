@@ -21,14 +21,14 @@ Slack Chat, a clone of Slack, is a full-stack web application. that allows users
 * Messages can only be sent and viewed by users included in this multi-person direct message
 * All group message threads will be shown in a list on the logged in user's main page
 * Logged in users will be able to edit and/or delete messages that they have created
-### 6. Channels (04/28/2022, 2 days) -- CRUD
+### 6. Channels (04/28/2022, 2.5 days) -- CRUD
 * Logged in users will be able to subscribe to channels, which are created to serve an intended purpose (i.e. A specific team or interest)
 * Only users who choose to subscribe to a channel are able to send messages and view messages of other subscribed users
 * Logged in users will be able to create new channels and delete channels that they are the creators of
 * Logged in users will be able to edit and/or delete messages that they have created
 * All channels that the logged in user is subscribed to will appear in a list on the logged in user's main page
 * Logged in users will be able to leave channels they have subscribed to
-### 7. Production README (04/29/2022, 0.5 days)
+### 7. Production README (04/30/2022, 0.5 days)
 
 ### Bonus Features
 #### Message Reactions (1-1.5 days) -- CRUD
