@@ -39,5 +39,5 @@ Slack Chat, a clone of Slack, is a full-stack web application. that allows users
 #### Custom Input Text Field (1 day)
 * The message input text field will include custom options like bold text, italic text, code snippets, etc.
 * The message composer will support file uploads and shares.
-### Notifications
+#### Notifications
 * Users will receive notifications when they receive a new message through a direct message, group message, or channel.
