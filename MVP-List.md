@@ -36,7 +36,7 @@ Slack Chat, a clone of Slack, is a full-stack web application. that allows users
 #### Search (1-2 days)
 * Users will be able to search for other users and/or channels
 * Users will then be able to select a user or channel from search and message that user or join that channel
-#### Custom Input Text Field (1 day)
+#### Custom Input Text Field (1-2 days)
 * The message input text field will include custom options like bold text, italic text, code snippets, etc.
 * The message composer will support file uploads and shares.
 * Users will be able to @ other users to call them out directly in groups or channels
