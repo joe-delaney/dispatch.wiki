@@ -29,7 +29,7 @@ Slack Chat, a clone of Slack, is a full-stack web application. that allows users
 * All channels that the logged in user is subscribed to will appear in a list on the logged in user's main page
 ### 7. Production README (04/29/2022, 0.5 days)
 
-### Bonus
+### Bonus Features
 #### Message Reactions (1-1.5 days) -- CRUD
 * Users will be able to react to other users messages (like, love, thumbs up, etc.)
 * The reaction count will be displayed for each message
