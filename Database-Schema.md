@@ -14,10 +14,10 @@
 * `display_name` is indexed to allow for quick search of users
 * `email` and `session_token` must be unique
 #### Associations
-* A user `has_many` subscribed channels `through` subscriptions
 * A user `has_many` created channels
 * A user `has_many` authored messages
-* A user `has_many` created groups
+* A user `has_many` subscribed channels `through` subscriptions
+* A user `has_many` subscribed groups `through` subscriptions
 
 `channels`
 | column_name | data_type | details                   |
