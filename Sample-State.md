@@ -115,3 +115,19 @@
     session: { currentUserId: 5}
 }
 ```
+## Details
+#### `ui`
+* This current display represents the channel or group that the logged in user has selected
+* The current display will determine most of the data that is held in state. Therefore,  state will be updated when the current display is changed
+* There will be various modals including channel / group subscriber details and user profile details
+#### `entities`
+* The users included in state will be the current user and any users subscribed to the current display
+* The messages included in state will be any messages sent through the current display
+* The channels included in state will be any channels that the current user is subscribed to
+* The groups included in state will be any groups that the current user is subscribed to
+* The subscriptions included in state will be the connection between the users in state and the currently selected channel or group
+#### `errors`
+* This slice of state will include any errors that need to be rendered to the current user
+* Examples include login errors, message errors, or search errors
+#### `session`
+* This slice of state will be used to keep track of the current session
