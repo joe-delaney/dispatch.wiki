@@ -1,4 +1,4 @@
-`users`
+## `users`
 | column_name     | data_type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
@@ -19,7 +19,7 @@
 * A user `has_many` subscribed channels `through` subscriptions
 * A user `has_many` subscribed groups `through` subscriptions
 
-`channels`
+## `channels`
 | column_name | data_type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
@@ -38,7 +38,7 @@
 * A channel `has_many` channel members `through` subscriptions
 * A channel `has_many` messages
 
-`messages`
+## `messages`
 | column_name     | data_type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
@@ -57,7 +57,7 @@
 * Using Polymorphic associations, a message `belongs_to` either a channel or a group
 * A message `belong_to` an author who can edit or delete that message
 
-`groups`
+## `groups`
 | column_name | data_type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
@@ -70,7 +70,7 @@
 * A group `has_many` users
 * A group `has_many` messages
 
-`subscriptions`
+## `subscriptions`
 | column_name       | data_type | details               |
 |-------------------|-----------|-----------------------|
 | id                | integer   | not null, primary key |
@@ -88,5 +88,15 @@
 #### Associations
 * A subscription `belongs_to` a subscribed channel or a subscribed group
 * A subscription `belongs_to` a subscriber
+
+## Bonus
+### `Reactions`
+| column_name | data_type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| message_id  | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
 
 
