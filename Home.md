@@ -5,4 +5,4 @@ Welcome to the Slack Chat wiki!
 * [Database Schema](https://github.com/joe-delaney/slack-chat/wiki/Database-Schema)
 * [Sample State](https://github.com/joe-delaney/slack-chat/wiki/Sample-State)
 * Frontend Routes and Components
-* Backend Routes
+* [Backend Routes](https://github.com/joe-delaney/slack-chat/wiki/Backend-Routes)
