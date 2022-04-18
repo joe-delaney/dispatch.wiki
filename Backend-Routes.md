@@ -5,6 +5,7 @@
 * `GET /` - `/api/users` - Used for user search feature
 * `POST /` - `/api/users` - Used for user sign up
 * `GET /` - `/api/users/:id` - Used to get current user info, including all subscribed channels and groups
+* `PATCH /` - `/api/users/:id` - Used to allow user to edit their information
 
 ## Session
 * `POST /` - `/api/session` - Used for user log in
@@ -13,5 +14,15 @@
 ## Channels
 * `GET /` - `/api/channels` - Used for channel search feature
 * `GET /` - `/api/channels/:id` - Used to get current channel info, including all messages sent in channel
+* `POST /` - `/api/channels` - Used to create a new channel
+* `PATCH /` - `/api/channels/:id` - Used to edit channel details
+* `DELETE /` - `/api/channels/:id` - Used to allow channel creator to delete channel
 
 ## Groups
+* `GET /` - `/api/groups/:id` - Used to get current group info, including all messages sent in group
+* `POST /` - `/api/groups` - Used to create a new group
+* `DELETE /` - `/api/groups/:id` - Used to allow group creator to delete group
+
+## Messages 
+
+## Subscriptions
