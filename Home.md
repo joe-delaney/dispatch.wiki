@@ -1,5 +1,7 @@
 Welcome to the Slack Chat wiki!
 
+Check out the live site here: [Slack Chat](https://github.com/joe-delaney/slack-chat/wiki/Home)
+
 # Slack Chat Design Documents
 * [MVP List](https://github.com/joe-delaney/slack-chat/wiki/MVP-List)
 * [Database Schema](https://github.com/joe-delaney/slack-chat/wiki/Database-Schema)
