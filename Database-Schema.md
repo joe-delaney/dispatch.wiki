@@ -14,10 +14,10 @@
 * `display_name` is indexed to allow for quick search of users
 * `email` and `session_token` must be unique
 #### Associations
-* A user `has_many` created channels
-* A user `has_many` authored messages
-* A user `has_many` subscribed channels `through` subscriptions
-* A user `has_many` subscribed groups `through` subscriptions
+* A user `has_many` `created_channels`
+* A user `has_many` `authored_messages`
+* A user `has_many` `subscribed_channels` `through` `subscriptions`
+* A user `has_many` `subscribed_groups` `through` `subscriptions`
 
 ## `channels`
 | column_name | data_type | details                   |
@@ -34,9 +34,9 @@
 * `name` is indexed to allow for quicker search of channels
 
 #### Associations
-* A channel `belongs_to` the channel creator
-* A channel `has_many` channel members `through` subscriptions
-* A channel `has_many` messages
+* A channel `belongs_to` the `channel_creator`
+* A channel `has_many` `channel_members` `through` `subscriptions`
+* A channel `has_many` `messages` 
 
 ## `messages`
 | column_name     | data_type | details               |
@@ -54,8 +54,8 @@
 * `text` should not be null
 
 #### Associations
-* Using Polymorphic associations, a message `belongs_to` either a channel or a group
-* A message `belong_to` an author who can edit or delete that message
+* Using Polymorphic associations, a message `belongs_to` either a `channel` or a `group`
+* A message `belongs_to` an `author` who can edit or delete that message
 
 ## `groups`
 | column_name | data_type | details               |
@@ -67,8 +67,9 @@
 * This table will be used for 2-person direct messages and larger group messages
 
 #### Associations
-* A group `has_many` users
-* A group `has_many` messages
+* A group `has_many` `users`
+* A group `has_many` `group_members` `through` `subscriptions`
+* A group `has_many` `messages` 
 
 ## `subscriptions`
 | column_name       | data_type | details               |
@@ -86,8 +87,8 @@
 * [`subscriber_id`, `subscribable_id`, `subscribable_type`] must be unique to ensure a user cannot subscribe to the same channel or group twice
 
 #### Associations
-* A subscription `belongs_to` a subscribed channel or a subscribed group
-* A subscription `belongs_to` a subscriber
+* A subscription `belongs_to` a `subscribed_channel` or a `subscribed_group`
+* A subscription `belongs_to` a `subscriber`
 
 ## Bonus
 ### `reactions`
