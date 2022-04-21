@@ -2,7 +2,7 @@
 * `GET /` - `StaticPagesController#root`
 
 ## Users
-* `GET /` - `/api/users` - Used for user search feature
+* `GET /` - `/api/users?search=queryString` - Used for user search feature, optional queryString will determine what results come back from api on a search
 * `POST /` - `/api/users` - Used for user sign up
 * `GET /` - `/api/users/:id` - Used to get current user info, including all subscribed channels and groups
 * `PATCH /` - `/api/users/:id` - Used to allow user to edit their information
@@ -12,7 +12,7 @@
 * `DELETE /` - `/api/session` - Used for user log out
 
 ## Channels
-* `GET /` - `/api/channels` - Used for channel search feature
+* `GET /` - `/api/channels?search=queryString` - Used for channel search feature, optional queryString will determine what results come back from api on a search
 * `GET /` - `/api/channels/:id` - Used to get current channel info, including all messages sent in channel
 * `POST /` - `/api/channels` - Used to create a new channel
 * `PATCH /` - `/api/channels/:id` - Used to edit channel details
