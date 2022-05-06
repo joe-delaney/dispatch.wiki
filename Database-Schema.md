@@ -46,12 +46,14 @@
 | author_id       | integer   | not null, foreign key |
 | messagable_id   | integer   | not null, foreign key |
 | messagable_type | string    | not null              |
+| edited          | boolean   | default => false      |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 #### Details
 * `author_id` refers to the user who created the message
 * `messagable_id` and `messagable_type` refers to where the message was added (channel or group). 
 * `text` should not be null
+* `edited` will be used to flag if this message has been edited by the message's author
 
 #### Associations
 * Using Polymorphic associations, a message `belongs_to` either a `channel` or a `group`
@@ -61,10 +63,12 @@
 | column_name | data_type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
+| hidden      | boolean   | default => false      |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 #### Details
 * This table will be used for 2-person direct messages and larger group messages
+* `hidden` will be used to display or hide the group from the user's sidebar
 
 #### Associations
 * A group `has_many` `users`
