@@ -74,38 +74,15 @@
                 id: 12
             }
         }, 
-        subscriptions: {
-            3: {
-                id: 3,
-                subscriber_id: 5,
-                subscribable_id: 5,
-                subscribable_type: "Channel"
-            },
-            9: {
-                id: 9,
-                subscriber_id: 6,
-                subscribable_id: 5,
-                subscribable_type: "Channel"
-            },
-            12: {
-                id: 12,
-                subscriber_id: 7,
-                subscribable_id: 5,
-                subscribable_type: "Channel"
-            },
-            14: {
-                id: 14,
-                subscriber_id: 8,
-                subscribable_id: 5,
-                subscribable_type: "Channel"
-            }
-        }
     },
     ui: {
-        modal: "none",  //"profile-detail", "channel-detail", "group-detail"
-        currentDisplayId: 5,
-        currentDisplayType: "Channel",
-        loading: true/false
+        modals: {
+             editModalDisplayed: false,
+             channelDetailsModalDisplayed: false,
+             createChannelModalDisplayed: false,
+             groupDetailsModalDisplayed: false,
+             editChannelModalDisplayed: false
+        }
     },
     errors: {
         login: ["Incorrect username/password"],
