@@ -2,7 +2,7 @@ Welcome to the Dispatch wiki!
 
 Check out the live site here: [Dispatch](https://dispatch-client.herokuapp.com/)
 
-# Slack Chat Design Documents
+# Dispatch Design Documents
 * [MVP List](https://github.com/joe-delaney/dispatch/wiki/MVP-List)
 * [Database Schema](https://github.com/joe-delaney/dispatch/wiki/Database-Schema)
 * [Sample State](https://github.com/joe-delaney/dispatch/wiki/Sample-State)
